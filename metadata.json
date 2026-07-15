@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Rehan Gaming World",
+  "description": "An ultimate gaming platform featuring 150+ games, with 25 free-to-play arcade and casual games, and 125 high-graphics premium games with a simulated checkout/currency system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
